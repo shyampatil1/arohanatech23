@@ -1,0 +1,72 @@
+[debug] [2024-02-24T14:29:03.395Z] ----------------------------------------------------------------------
+[debug] [2024-02-24T14:29:03.397Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Shyam\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --force
+[debug] [2024-02-24T14:29:03.397Z] CLI Version:   13.3.1
+[debug] [2024-02-24T14:29:03.398Z] Platform:      win32
+[debug] [2024-02-24T14:29:03.398Z] Node Version:  v20.11.1
+[debug] [2024-02-24T14:29:03.398Z] Time:          Sat Feb 24 2024 19:59:03 GMT+0530 (India Standard Time)
+[debug] [2024-02-24T14:29:03.398Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2024-02-24T14:29:03.446Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2024-02-24T14:29:03.446Z] > authorizing via signed-in user (shyam.p.patil@gmail.com)
+[debug] [2024-02-24T14:29:03.446Z] [iam] checking project arohana-fb480 for permissions ["cloudconfig.configs.get","cloudconfig.configs.update","firebase.projects.get","firebasedatabase.instances.update","firebasehosting.sites.update"]
+[debug] [2024-02-24T14:29:03.447Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions [none]
+[debug] [2024-02-24T14:29:03.447Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions x-goog-quota-user=projects/arohana-fb480
+[debug] [2024-02-24T14:29:03.448Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions {"permissions":["cloudconfig.configs.get","cloudconfig.configs.update","firebase.projects.get","firebasedatabase.instances.update","firebasehosting.sites.update"]}
+[debug] [2024-02-24T14:29:04.766Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions 200
+[debug] [2024-02-24T14:29:04.767Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions {"permissions":["cloudconfig.configs.get","cloudconfig.configs.update","firebase.projects.get","firebasedatabase.instances.update","firebasehosting.sites.update"]}
+[debug] [2024-02-24T14:29:04.768Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 [none]
+[debug] [2024-02-24T14:29:05.249Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 200
+[debug] [2024-02-24T14:29:05.249Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 {"projectId":"arohana-fb480","projectNumber":"37051206753","displayName":"Arohana","name":"projects/arohana-fb480","resources":{"hostingSite":"arohana-fb480","realtimeDatabaseInstance":"arohana-fb480-default-rtdb"},"state":"ACTIVE","etag":"1_1515319f-3622-4b12-bd43-6ca2f637e6c3"}
+[debug] [2024-02-24T14:29:05.250Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 [none]
+[debug] [2024-02-24T14:29:05.598Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 200
+[debug] [2024-02-24T14:29:05.598Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 {"projectId":"arohana-fb480","projectNumber":"37051206753","displayName":"Arohana","name":"projects/arohana-fb480","resources":{"hostingSite":"arohana-fb480","realtimeDatabaseInstance":"arohana-fb480-default-rtdb"},"state":"ACTIVE","etag":"1_1515319f-3622-4b12-bd43-6ca2f637e6c3"}
+[info] 
+[info] === Deploying to 'arohana-fb480'...
+[info] 
+[info] i  deploying database, hosting, remoteconfig 
+[info] i  database: checking rules syntax... 
+[debug] [2024-02-24T14:29:05.605Z] >>> [apiv2][query] GET https://firebasedatabase.googleapis.com/v1beta/projects/arohana-fb480/locations/-/instances/arohana-fb480-default-rtdb [none]
+[debug] [2024-02-24T14:29:07.469Z] <<< [apiv2][status] GET https://firebasedatabase.googleapis.com/v1beta/projects/arohana-fb480/locations/-/instances/arohana-fb480-default-rtdb 200
+[debug] [2024-02-24T14:29:07.469Z] <<< [apiv2][body] GET https://firebasedatabase.googleapis.com/v1beta/projects/arohana-fb480/locations/-/instances/arohana-fb480-default-rtdb {"name":"projects/37051206753/locations/asia-southeast1/instances/arohana-fb480-default-rtdb","project":"projects/37051206753","databaseUrl":"https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app","type":"DEFAULT_DATABASE","state":"ACTIVE"}
+[debug] [2024-02-24T14:29:07.471Z] >>> [apiv2][query] PUT https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app/.settings/rules.json dryRun=true
+[debug] [2024-02-24T14:29:07.471Z] >>> [apiv2][body] PUT https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app/.settings/rules.json "{\n  /* Visit https://firebase.google.com/docs/database/security to learn more about security rules. */\n  \"rules\": {\n    \".read\": false,\n    \".write\": false\n  }\n}"
+[debug] [2024-02-24T14:29:07.867Z] <<< [apiv2][status] PUT https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app/.settings/rules.json 401
+[debug] [2024-02-24T14:29:07.867Z] <<< [apiv2][body] PUT https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app/.settings/rules.json {"error":"Unauthorized request."}
+[error] 
+[error] Error: Unexpected error while deploying database rules.
+[debug] [2024-02-24T14:36:45.408Z] ----------------------------------------------------------------------
+[debug] [2024-02-24T14:36:45.409Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Shyam\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2024-02-24T14:36:45.410Z] CLI Version:   13.3.1
+[debug] [2024-02-24T14:36:45.410Z] Platform:      win32
+[debug] [2024-02-24T14:36:45.410Z] Node Version:  v20.11.1
+[debug] [2024-02-24T14:36:45.410Z] Time:          Sat Feb 24 2024 20:06:45 GMT+0530 (India Standard Time)
+[debug] [2024-02-24T14:36:45.410Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2024-02-24T14:36:45.512Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2024-02-24T14:36:45.513Z] > authorizing via signed-in user (shyam.p.patil@gmail.com)
+[debug] [2024-02-24T14:36:45.513Z] [iam] checking project arohana-fb480 for permissions ["cloudconfig.configs.get","cloudconfig.configs.update","firebase.projects.get","firebasedatabase.instances.update","firebasehosting.sites.update"]
+[debug] [2024-02-24T14:36:45.514Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions [none]
+[debug] [2024-02-24T14:36:45.515Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions x-goog-quota-user=projects/arohana-fb480
+[debug] [2024-02-24T14:36:45.515Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions {"permissions":["cloudconfig.configs.get","cloudconfig.configs.update","firebase.projects.get","firebasedatabase.instances.update","firebasehosting.sites.update"]}
+[debug] [2024-02-24T14:36:47.085Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions 200
+[debug] [2024-02-24T14:36:47.085Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/arohana-fb480:testIamPermissions {"permissions":["cloudconfig.configs.get","cloudconfig.configs.update","firebase.projects.get","firebasedatabase.instances.update","firebasehosting.sites.update"]}
+[debug] [2024-02-24T14:36:47.086Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 [none]
+[debug] [2024-02-24T14:36:47.600Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 200
+[debug] [2024-02-24T14:36:47.600Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 {"projectId":"arohana-fb480","projectNumber":"37051206753","displayName":"Arohana","name":"projects/arohana-fb480","resources":{"hostingSite":"arohana-fb480","realtimeDatabaseInstance":"arohana-fb480-default-rtdb"},"state":"ACTIVE","etag":"1_1515319f-3622-4b12-bd43-6ca2f637e6c3"}
+[debug] [2024-02-24T14:36:47.600Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 [none]
+[debug] [2024-02-24T14:36:47.957Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 200
+[debug] [2024-02-24T14:36:47.957Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/arohana-fb480 {"projectId":"arohana-fb480","projectNumber":"37051206753","displayName":"Arohana","name":"projects/arohana-fb480","resources":{"hostingSite":"arohana-fb480","realtimeDatabaseInstance":"arohana-fb480-default-rtdb"},"state":"ACTIVE","etag":"1_1515319f-3622-4b12-bd43-6ca2f637e6c3"}
+[info] 
+[info] === Deploying to 'arohana-fb480'...
+[info] 
+[info] i  deploying database, hosting, remoteconfig 
+[info] i  database: checking rules syntax... 
+[debug] [2024-02-24T14:36:47.961Z] >>> [apiv2][query] GET https://firebasedatabase.googleapis.com/v1beta/projects/arohana-fb480/locations/-/instances/arohana-fb480-default-rtdb [none]
+[debug] [2024-02-24T14:36:49.579Z] <<< [apiv2][status] GET https://firebasedatabase.googleapis.com/v1beta/projects/arohana-fb480/locations/-/instances/arohana-fb480-default-rtdb 200
+[debug] [2024-02-24T14:36:49.579Z] <<< [apiv2][body] GET https://firebasedatabase.googleapis.com/v1beta/projects/arohana-fb480/locations/-/instances/arohana-fb480-default-rtdb {"name":"projects/37051206753/locations/asia-southeast1/instances/arohana-fb480-default-rtdb","project":"projects/37051206753","databaseUrl":"https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app","type":"DEFAULT_DATABASE","state":"ACTIVE"}
+[debug] [2024-02-24T14:36:49.580Z] >>> [apiv2][query] PUT https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app/.settings/rules.json dryRun=true
+[debug] [2024-02-24T14:36:49.580Z] >>> [apiv2][body] PUT https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app/.settings/rules.json "{\n  /* Visit https://firebase.google.com/docs/database/security to learn more about security rules. */\n  \"rules\": {\n    \".read\": false,\n    \".write\": false\n  }\n}"
+[debug] [2024-02-24T14:36:49.786Z] <<< [apiv2][status] PUT https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app/.settings/rules.json 401
+[debug] [2024-02-24T14:36:49.786Z] <<< [apiv2][body] PUT https://arohana-fb480-default-rtdb.asia-southeast1.firebasedatabase.app/.settings/rules.json {"error":"Unauthorized request."}
+[error] 
+[error] Error: Unexpected error while deploying database rules.
